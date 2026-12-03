@@ -6,7 +6,7 @@
 </p>
 
 <p align="left">
-  ### Projetos em Destaque:
+  <strong>Projetos em Destaque:</strong>
 
 [**Histórias em Jogo (1ª Edição)**](https://arikleyton.github.io/historias-em-jogo/) \
 Projeto de Gamificação e Quadrinhos Interativos no Ensino de História. \
@@ -28,7 +28,7 @@ Ano: 2026.1
 <br/>
 <br/>
 
-[**Histórias em Jogo (2ª Edição)**](https://arikleyton.github.io/historias-em-jogo/) \
+[**Histórias em Jogo (2ª Edição)**](https://arikleyton.github.io/historias-em-jogo2/) \
 Projeto de Gamificação e Quadrinhos Interativos sobre Encantos e Mistérios da Amazônia. \
 Linguagens & Tecnologias: `HTML`, `JavaScript`, `Biblioteca Phaser` \
 Ano: 2026.2
