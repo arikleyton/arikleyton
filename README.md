@@ -1,16 +1,38 @@
-## Hi there 👋
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="400" align="right">
 
-<!--
-**arikleyton/arikleyton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <strong>ARIKLEYTON FERREIRA</strong><br>
+  Professor e Gamer nas maior parte do tempo.
+</p>
 
-Here are some ideas to get you started:
+<p align="left">
+  ### Projetos em Destaque:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Histórias em Jogo (1ª Edição)**](https://arikleyton.github.io/historias-em-jogo/) \
+Projeto de Gamificação e Quadrinhos Interativos no Ensino de História. \
+Linguagens & Tecnologias: `HTML`, `JavaScript`, `Biblioteca Phaser` \
+Ano: 2026.1
+<br/>
+<br/>
+
+[**Evolu-Pet**](https://arikleyton.github.io/Evolu-Pet/) \
+Participação na GameJam UNDB 2026 \
+Linguagens & Tecnologias: `HTML`, `JavaScript`, `Biblioteca Phaser` \
+Ano: 2026.1
+<br/>
+<br/>
+
+[**Game Jame IFPA-PGM**](https://arikleyton.github.io/GameJam2026/) \
+Competição de desenvolvimento de jogos \
+Ano: 2026.1
+<br/>
+<br/>
+
+[**Histórias em Jogo (2ª Edição)**](https://arikleyton.github.io/historias-em-jogo/) \
+Projeto de Gamificação e Quadrinhos Interativos sobre Encantos e Mistérios da Amazônia. \
+Linguagens & Tecnologias: `HTML`, `JavaScript`, `Biblioteca Phaser` \
+Ano: 2026.2
+<br/>
+<br/>
+
+</p>
