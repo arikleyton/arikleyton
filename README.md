@@ -35,4 +35,11 @@ Ano: 2026.2
 <br/>
 <br/>
 
+[**VitrineRA**](https://arikleyton.github.io/vitrineRA/) \
+Acervo Interativo em Realidade Aumentada. \
+Linguagens & Tecnologias: `HTML`, `JavaScript` \
+Ano: 2026.2
+<br/>
+<br/>
+
 </p>
