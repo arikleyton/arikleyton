@@ -2,7 +2,7 @@
 
 <p align="left">
   <strong>ARIKLEYTON FERREIRA</strong><br>
-  Professor e Gamer nas maior parte do tempo.
+  Gamer na vida e Professor nas horas vagas.
 </p>
 
 <p align="left">
@@ -37,7 +37,7 @@ Ano: 2026.2
 
 [**VitrineRA**](https://arikleyton.github.io/vitrineRA/) \
 Acervo Interativo em Realidade Aumentada. \
-Linguagens & Tecnologias: `HTML`, `JavaScript` \
+Linguagens & Tecnologias: `HTML`, `JavaScript`, `Biblioteca MindAR`, `Blender` \
 Ano: 2026.2
 <br/>
 <br/>
